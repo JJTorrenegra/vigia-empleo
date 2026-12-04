@@ -1,6 +1,5 @@
 {
  "dias_boe": [
-  "2026-10-29",
   "2026-10-30",
   "2026-10-31",
   "2026-11-02",
@@ -29,16 +28,23 @@
   "2026-11-28",
   "2026-11-30",
   "2026-12-01",
-  "2026-12-02"
+  "2026-12-02",
+  "2026-12-03"
  ],
  "filtro": 3,
  "pendientes": {},
  "ultima": {
-  "hora": "03/12/2026 17:49",
-  "revisados": 0,
+  "hora": "04/12/2026 16:59",
+  "revisados": 142,
   "pendientes": 0
  },
- "portales_vistos": {},
+ "portales_vistos": {
+  "CTG:00011517MO": "2026-12-04",
+  "CTG:00011519MO": "2026-12-04",
+  "CTG:00011307MO": "2026-12-04",
+  "CTG:00011345MO": "2026-12-04",
+  "CTG:00011308MO": "2026-12-04"
+ },
  "portales_actual": [
   {
    "titulo": "Portal de Empleo Público de la CARM",
@@ -75,7 +81,63 @@
     {
      "nombre": "Convocatorias con inscripción abierta",
      "url": "https://selectact.cartagena.es/opac/busca.php?busca2=v12abierta&formTipo=0&codopac=OP003&getxpagina=200",
-     "filas": [],
+     "filas": [
+      {
+       "codigo": "00011517MO",
+       "titulo": "A2 ARQUITECTO TÉCNICO.",
+       "detalle": "Concurso oposición (Libre) · Plazas: Libre 3",
+       "fase": "Abierta",
+       "plazo": "04/12/2026 - 12/01/2027",
+       "url": "https://selectact.cartagena.es/opac/ficha.php?informatico=00011517MO&codopac=OP003&idpag=1558591266&presenta=mercurio",
+       "busqueda": "Convocatorias con inscripción abierta",
+       "portal": "Ayuntamiento de Cartagena · Convocatorias",
+       "nuevo": true
+      },
+      {
+       "codigo": "00011519MO",
+       "titulo": "A2 INGENIERO TÉCNICO DE OBRAS PÚBLICAS.",
+       "detalle": "Concurso oposición (Libre) · Plazas: Libre 1",
+       "fase": "Abierta",
+       "plazo": "04/12/2026 - 12/01/2027",
+       "url": "https://selectact.cartagena.es/opac/ficha.php?informatico=00011519MO&codopac=OP003&idpag=1558591266&presenta=mercurio",
+       "busqueda": "Convocatorias con inscripción abierta",
+       "portal": "Ayuntamiento de Cartagena · Convocatorias",
+       "nuevo": true
+      },
+      {
+       "codigo": "00011307MO",
+       "titulo": "A2 INSPECTOR POLICÍA LOCAL.",
+       "detalle": "Concurso oposición (Promoción interna) · Plazas: Promoción interna 14",
+       "fase": "Abierta",
+       "plazo": "04/12/2026 - 12/01/2027",
+       "url": "https://selectact.cartagena.es/opac/ficha.php?informatico=00011307MO&codopac=OP003&idpag=1558591266&presenta=mercurio",
+       "busqueda": "Convocatorias con inscripción abierta",
+       "portal": "Ayuntamiento de Cartagena · Convocatorias",
+       "nuevo": true
+      },
+      {
+       "codigo": "00011345MO",
+       "titulo": "A2 PROFESOR DE ESCUELAS INFANTILES (Promoción Interna).",
+       "detalle": "Concurso oposición (Promoción interna) · Plazas: Promoción interna 18",
+       "fase": "Abierta",
+       "plazo": "04/12/2026 - 12/01/2027",
+       "url": "https://selectact.cartagena.es/opac/ficha.php?informatico=00011345MO&codopac=OP003&idpag=1558591266&presenta=mercurio",
+       "busqueda": "Convocatorias con inscripción abierta",
+       "portal": "Ayuntamiento de Cartagena · Convocatorias",
+       "nuevo": true
+      },
+      {
+       "codigo": "00011308MO",
+       "titulo": "B SUBINSPECTOR POLICÍA LOCAL.",
+       "detalle": "Concurso oposición (Promoción interna) · Plazas: Promoción interna 18",
+       "fase": "Abierta",
+       "plazo": "04/12/2026 - 12/01/2027",
+       "url": "https://selectact.cartagena.es/opac/ficha.php?informatico=00011308MO&codopac=OP003&idpag=1558591266&presenta=mercurio",
+       "busqueda": "Convocatorias con inscripción abierta",
+       "portal": "Ayuntamiento de Cartagena · Convocatorias",
+       "nuevo": true
+      }
+     ],
      "error": ""
     }
    ]
