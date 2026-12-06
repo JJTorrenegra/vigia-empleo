@@ -1,6 +1,5 @@
 {
  "dias_boe": [
-  "2026-10-31",
   "2026-11-02",
   "2026-11-03",
   "2026-11-04",
@@ -29,12 +28,13 @@
   "2026-12-01",
   "2026-12-02",
   "2026-12-03",
-  "2026-12-04"
+  "2026-12-04",
+  "2026-12-05"
  ],
  "filtro": 3,
  "pendientes": {},
  "ultima": {
-  "hora": "05/12/2026 22:59",
+  "hora": "06/12/2026 17:23",
   "revisados": 0,
   "pendientes": 0
  },
@@ -43,7 +43,9 @@
   "CTG:00011519MO": "2026-12-04",
   "CTG:00011307MO": "2026-12-04",
   "CTG:00011345MO": "2026-12-04",
-  "CTG:00011308MO": "2026-12-04"
+  "CTG:00011308MO": "2026-12-04",
+  "CTG:00011518MO": "2026-12-06",
+  "CTG:00011520MO": "2026-12-06"
  },
  "portales_actual": [
   {
@@ -88,10 +90,21 @@
        "detalle": "Concurso oposición (Libre) · Plazas: Libre 3",
        "fase": "Abierta",
        "plazo": "04/12/2026 - 12/01/2027",
-       "url": "https://selectact.cartagena.es/opac/ficha.php?informatico=00011517MO&codopac=OP003&idpag=2159466960&presenta=mercurio",
+       "url": "https://selectact.cartagena.es/opac/ficha.php?informatico=00011517MO&codopac=OP003&idpag=1623561527&presenta=mercurio",
        "busqueda": "Convocatorias con inscripción abierta",
        "portal": "Ayuntamiento de Cartagena · Convocatorias",
        "nuevo": false
+      },
+      {
+       "codigo": "00011518MO",
+       "titulo": "A1 INGENIERO DE CAMINOS.",
+       "detalle": "Concurso oposición (Libre) · Plazas: Libre 2",
+       "fase": "Abierta",
+       "plazo": "05/12/2026 - 13/01/2027",
+       "url": "https://selectact.cartagena.es/opac/ficha.php?informatico=00011518MO&codopac=OP003&idpag=1623561527&presenta=mercurio",
+       "busqueda": "Convocatorias con inscripción abierta",
+       "portal": "Ayuntamiento de Cartagena · Convocatorias",
+       "nuevo": true
       },
       {
        "codigo": "00011519MO",
@@ -99,10 +112,21 @@
        "detalle": "Concurso oposición (Libre) · Plazas: Libre 1",
        "fase": "Abierta",
        "plazo": "04/12/2026 - 12/01/2027",
-       "url": "https://selectact.cartagena.es/opac/ficha.php?informatico=00011519MO&codopac=OP003&idpag=2159466960&presenta=mercurio",
+       "url": "https://selectact.cartagena.es/opac/ficha.php?informatico=00011519MO&codopac=OP003&idpag=1623561527&presenta=mercurio",
        "busqueda": "Convocatorias con inscripción abierta",
        "portal": "Ayuntamiento de Cartagena · Convocatorias",
        "nuevo": false
+      },
+      {
+       "codigo": "00011520MO",
+       "titulo": "A2 INGENIERO TÉCNICO INDUSTRIAL.",
+       "detalle": "Concurso oposición (Libre) · Plazas: Libre 4",
+       "fase": "Abierta",
+       "plazo": "05/12/2026 - 13/01/2027",
+       "url": "https://selectact.cartagena.es/opac/ficha.php?informatico=00011520MO&codopac=OP003&idpag=1623561527&presenta=mercurio",
+       "busqueda": "Convocatorias con inscripción abierta",
+       "portal": "Ayuntamiento de Cartagena · Convocatorias",
+       "nuevo": true
       },
       {
        "codigo": "00011307MO",
@@ -110,7 +134,7 @@
        "detalle": "Concurso oposición (Promoción interna) · Plazas: Promoción interna 14",
        "fase": "Abierta",
        "plazo": "04/12/2026 - 12/01/2027",
-       "url": "https://selectact.cartagena.es/opac/ficha.php?informatico=00011307MO&codopac=OP003&idpag=2159466960&presenta=mercurio",
+       "url": "https://selectact.cartagena.es/opac/ficha.php?informatico=00011307MO&codopac=OP003&idpag=1623561527&presenta=mercurio",
        "busqueda": "Convocatorias con inscripción abierta",
        "portal": "Ayuntamiento de Cartagena · Convocatorias",
        "nuevo": false
@@ -121,7 +145,7 @@
        "detalle": "Concurso oposición (Promoción interna) · Plazas: Promoción interna 18",
        "fase": "Abierta",
        "plazo": "04/12/2026 - 12/01/2027",
-       "url": "https://selectact.cartagena.es/opac/ficha.php?informatico=00011345MO&codopac=OP003&idpag=2159466960&presenta=mercurio",
+       "url": "https://selectact.cartagena.es/opac/ficha.php?informatico=00011345MO&codopac=OP003&idpag=1623561527&presenta=mercurio",
        "busqueda": "Convocatorias con inscripción abierta",
        "portal": "Ayuntamiento de Cartagena · Convocatorias",
        "nuevo": false
@@ -132,7 +156,7 @@
        "detalle": "Concurso oposición (Promoción interna) · Plazas: Promoción interna 18",
        "fase": "Abierta",
        "plazo": "04/12/2026 - 12/01/2027",
-       "url": "https://selectact.cartagena.es/opac/ficha.php?informatico=00011308MO&codopac=OP003&idpag=2159466960&presenta=mercurio",
+       "url": "https://selectact.cartagena.es/opac/ficha.php?informatico=00011308MO&codopac=OP003&idpag=1623561527&presenta=mercurio",
        "busqueda": "Convocatorias con inscripción abierta",
        "portal": "Ayuntamiento de Cartagena · Convocatorias",
        "nuevo": false
