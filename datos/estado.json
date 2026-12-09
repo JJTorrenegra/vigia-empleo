@@ -1,6 +1,5 @@
 {
  "dias_boe": [
-  "2026-11-03",
   "2026-11-04",
   "2026-11-05",
   "2026-11-06",
@@ -29,13 +28,14 @@
   "2026-12-03",
   "2026-12-04",
   "2026-12-05",
-  "2026-12-07"
+  "2026-12-07",
+  "2026-12-08"
  ],
  "filtro": 3,
  "pendientes": {},
  "ultima": {
-  "hora": "08/12/2026 20:32",
-  "revisados": 71,
+  "hora": "09/12/2026 01:56",
+  "revisados": 22,
   "pendientes": 0
  },
  "portales_vistos": {
@@ -90,7 +90,7 @@
        "detalle": "Concurso oposición (Libre) · Plazas: Libre 3",
        "fase": "Abierta",
        "plazo": "04/12/2026 - 12/01/2027",
-       "url": "https://selectact.cartagena.es/opac/ficha.php?informatico=00011517MO&codopac=OP003&idpag=1932588078&presenta=mercurio",
+       "url": "https://selectact.cartagena.es/opac/ficha.php?informatico=00011517MO&codopac=OP003&idpag=0056429346&presenta=mercurio",
        "busqueda": "Convocatorias con inscripción abierta",
        "portal": "Ayuntamiento de Cartagena · Convocatorias",
        "nuevo": false
@@ -101,7 +101,7 @@
        "detalle": "Concurso oposición (Libre) · Plazas: Libre 2",
        "fase": "Abierta",
        "plazo": "05/12/2026 - 13/01/2027",
-       "url": "https://selectact.cartagena.es/opac/ficha.php?informatico=00011518MO&codopac=OP003&idpag=1932588078&presenta=mercurio",
+       "url": "https://selectact.cartagena.es/opac/ficha.php?informatico=00011518MO&codopac=OP003&idpag=0056429346&presenta=mercurio",
        "busqueda": "Convocatorias con inscripción abierta",
        "portal": "Ayuntamiento de Cartagena · Convocatorias",
        "nuevo": false
@@ -112,7 +112,7 @@
        "detalle": "Concurso oposición (Libre) · Plazas: Libre 1",
        "fase": "Abierta",
        "plazo": "04/12/2026 - 12/01/2027",
-       "url": "https://selectact.cartagena.es/opac/ficha.php?informatico=00011519MO&codopac=OP003&idpag=1932588078&presenta=mercurio",
+       "url": "https://selectact.cartagena.es/opac/ficha.php?informatico=00011519MO&codopac=OP003&idpag=0056429346&presenta=mercurio",
        "busqueda": "Convocatorias con inscripción abierta",
        "portal": "Ayuntamiento de Cartagena · Convocatorias",
        "nuevo": false
@@ -123,7 +123,7 @@
        "detalle": "Concurso oposición (Libre) · Plazas: Libre 4",
        "fase": "Abierta",
        "plazo": "05/12/2026 - 13/01/2027",
-       "url": "https://selectact.cartagena.es/opac/ficha.php?informatico=00011520MO&codopac=OP003&idpag=1932588078&presenta=mercurio",
+       "url": "https://selectact.cartagena.es/opac/ficha.php?informatico=00011520MO&codopac=OP003&idpag=0056429346&presenta=mercurio",
        "busqueda": "Convocatorias con inscripción abierta",
        "portal": "Ayuntamiento de Cartagena · Convocatorias",
        "nuevo": false
@@ -134,7 +134,7 @@
        "detalle": "Concurso oposición (Promoción interna) · Plazas: Promoción interna 14",
        "fase": "Abierta",
        "plazo": "04/12/2026 - 12/01/2027",
-       "url": "https://selectact.cartagena.es/opac/ficha.php?informatico=00011307MO&codopac=OP003&idpag=1932588078&presenta=mercurio",
+       "url": "https://selectact.cartagena.es/opac/ficha.php?informatico=00011307MO&codopac=OP003&idpag=0056429346&presenta=mercurio",
        "busqueda": "Convocatorias con inscripción abierta",
        "portal": "Ayuntamiento de Cartagena · Convocatorias",
        "nuevo": false
@@ -145,7 +145,7 @@
        "detalle": "Concurso oposición (Promoción interna) · Plazas: Promoción interna 18",
        "fase": "Abierta",
        "plazo": "04/12/2026 - 12/01/2027",
-       "url": "https://selectact.cartagena.es/opac/ficha.php?informatico=00011345MO&codopac=OP003&idpag=1932588078&presenta=mercurio",
+       "url": "https://selectact.cartagena.es/opac/ficha.php?informatico=00011345MO&codopac=OP003&idpag=0056429346&presenta=mercurio",
        "busqueda": "Convocatorias con inscripción abierta",
        "portal": "Ayuntamiento de Cartagena · Convocatorias",
        "nuevo": false
@@ -156,7 +156,7 @@
        "detalle": "Concurso oposición (Promoción interna) · Plazas: Promoción interna 18",
        "fase": "Abierta",
        "plazo": "04/12/2026 - 12/01/2027",
-       "url": "https://selectact.cartagena.es/opac/ficha.php?informatico=00011308MO&codopac=OP003&idpag=1932588078&presenta=mercurio",
+       "url": "https://selectact.cartagena.es/opac/ficha.php?informatico=00011308MO&codopac=OP003&idpag=0056429346&presenta=mercurio",
        "busqueda": "Convocatorias con inscripción abierta",
        "portal": "Ayuntamiento de Cartagena · Convocatorias",
        "nuevo": false
