@@ -733,5 +733,35 @@
   "municipio": "",
   "fragmento": "…finitivo, siempre que de dichas modificaciones no se desprenda una alteración sustancial de su contenido. En esta situación se encuentra el puesto denominado Administrativo/a Apoyo, código AS00346. Esta modificación se anotará en el Registro General de Personal, en su caso. Tercero. La presente Orden tendrá efectos del día siguie…",
   "detectado": "2026-12-10"
+ },
+ {
+  "promocion": false,
+  "tipo": "convocatoria",
+  "perfil": "proyectos europeos",
+  "id": "BORM-846816",
+  "fuente": "BORM",
+  "titulo": "6132 Anuncio de la Resolución del Rector de la Universidad de Murcia R-1625/2026 de 2 de diciembre, referente a la convocatoria para proveer una plaza de Técnico/a Especialista de la misma. (1 página/s - 673.56KB)",
+  "organismo": "Consejería de Medio Ambiente, Industria, Universidades, Investigación y Mar Menor - Universidad de Murcia",
+  "seccion": "I2. Autoridades y Personal",
+  "fecha": "2026-12-11",
+  "url": "https://www.borm.es/services/anuncio/846816/pdf",
+  "municipio": "",
+  "fragmento": "…dad de Murcia, acceso libre por el sistema de concurso, vinculada a la línea de investigación “Asesoramiento y apoyo técnico para la preparación y gestión de proyectos europeos de investigación”, al amparo del contrato de actividades científico-técnicas regulado conforme al artículo 23 bis de la Ley 14/2011, de 1 de junio, de la Cie…",
+  "detectado": "2026-12-11"
+ },
+ {
+  "promocion": true,
+  "tipo": "empleo público",
+  "perfil": "Técnico de Gestión",
+  "id": "BORM-846829",
+  "fuente": "BORM",
+  "titulo": "6145 Aprobación del Instrumento de planificación plurianual para la reducción temporalidad del empleo público 2026-2029. (8 página/s - 743.38KB)",
+  "organismo": "Alcantarilla",
+  "seccion": "IV. Administración Local",
+  "fecha": "2026-12-11",
+  "url": "https://www.borm.es/services/anuncio/846829/pdf",
+  "municipio": "Alcantarilla",
+  "fragmento": "…temporalidad en serían: Clase Subgrupo Denominación Técnica Superior A1 Arquitecto/a Técnico Superior A1 Asesor Jurídico Servicios Sociales Técnico Superior A1 Técnico de Gestión y Administración Pública Técnica Medio A2 Arquitecto Técnico Técnica Media A2 Director/a de Biblioteca Técnica Media A2 Educador/a social Técnica Media A2 Inge…",
+  "detectado": "2026-12-11"
  }
 ]
