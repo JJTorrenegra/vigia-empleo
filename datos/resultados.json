@@ -763,5 +763,35 @@
   "municipio": "Alcantarilla",
   "fragmento": "…temporalidad en serían: Clase Subgrupo Denominación Técnica Superior A1 Arquitecto/a Técnico Superior A1 Asesor Jurídico Servicios Sociales Técnico Superior A1 Técnico de Gestión y Administración Pública Técnica Medio A2 Arquitecto Técnico Técnica Media A2 Director/a de Biblioteca Técnica Media A2 Educador/a social Técnica Media A2 Inge…",
   "detectado": "2026-12-11"
+ },
+ {
+  "promocion": true,
+  "tipo": "puestos",
+  "perfil": "ADMINISTRATIVO",
+  "id": "BORM-846858",
+  "fuente": "BORM",
+  "titulo": "6174 Orden de 9 de diciembre de 2026 de la Consejería de Economía, Hacienda, Portavocía, Fondos Europeos y Transformación Digital, por la que se modifica la relación de puestos de trabajo de la Administración Pública de la Región de Murcia. (12 página/s - 446.59KB)",
+  "organismo": "Consejería de Economía, Hacienda, Portavocía, Fondos Europeos y Transformación Digital",
+  "seccion": "I2. Autoridades y Personal",
+  "fecha": "2026-12-14",
+  "url": "https://www.borm.es/services/anuncio/846858/pdf",
+  "municipio": "",
+  "fragmento": "…o 30250 D.G. DE ADMINISTRACIÓN LOCAL; Grupo/Subgrupo C1; Nivel 16; C.E. 4038,58 €; Jornada ORDINARIA; Provisión CONCURSO DE MÉRITOS; Cuerpo/s CGX00 CUERPO ADMINISTRATIVO; En Denominación debe decir TÉCNICO/A, en Nivel 20, en C.E. 7980,56 €, en Grupo/Subgrupo A2, en Cuerpo(s) BGX00 CUERPO GESTIÓN ADMINISTRATIVA y asignar…",
+  "detectado": "2026-12-14"
+ },
+ {
+  "promocion": false,
+  "tipo": "puesto",
+  "perfil": "Administrativo",
+  "id": "BORM-846886",
+  "fuente": "BORM",
+  "titulo": "6202 Edicto provisión temporal, mediante comisión de servicios, de 1 puesto de Administrativo de Gestión Tributaria, subgrupo C1, del Ayuntamiento de Torre Pacheco. (1 página/s - 197.69KB)",
+  "organismo": "Torre Pacheco",
+  "seccion": "IV. Administración Local",
+  "fecha": "2026-12-14",
+  "url": "https://www.borm.es/services/anuncio/846886/pdf",
+  "municipio": "Torre-Pacheco",
+  "fragmento": "…m.es D.L. MU-395/1985 - ISSN: 1989-1474 IV. Administración Local Torre Pacheco 6202 Edicto provisión temporal, mediante comisión de servicios, de 1 puesto de Administrativo de Gestión Tributaria, subgrupo C1, del Ayuntamiento de Torre Pacheco. Mediante Decreto n.º 2026/4399 de la Concejal Delegada de Personal, Contratación y Seg…",
+  "detectado": "2026-12-14"
  }
 ]
