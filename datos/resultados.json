@@ -943,5 +943,35 @@
   "municipio": "",
   "fragmento": "…o 295 Miércoles, 23 de diciembre de 2026 www.borm.es D.L. MU-395/1985 - ISSN: 1989-1474 GRUPO PROF./ OPCIONES Nº PLAZAS TIPO PERSONAL A2 No Sanitario Gestión Administrativa 1 A2 No Sanitario Trabajo Social 2 TOTAL A2 NO SANITARIO 3 C1 No Sanitario Administrativo/a 8 TOTAL C1 NO SANITARIO 8 C2 No Sanitario Auxiliar Ad…",
   "detectado": "2026-12-23"
+ },
+ {
+  "promocion": false,
+  "tipo": "pruebas selectivas",
+  "perfil": "Escala de Gestión",
+  "id": "BORM-847135",
+  "fuente": "BORM",
+  "titulo": "6451 Resolución del Rector de la Universidad de Murcia R-1740/2026 de 21 de diciembre, por la que se nombran funcionarios y funcionarias de carrera a las personas aspirantes que han superado las pruebas selectivas para el acceso a la Escala de Gestión: Especialidad Auditoría y Contabilidad de la misma. (2 página/s - 703.03KB)",
+  "organismo": "Consejería de Medio Ambiente, Industria, Universidades, Investigación y Mar Menor - Universidad de Murcia",
+  "seccion": "I2. Autoridades y Personal",
+  "fecha": "2026-12-24",
+  "url": "https://www.borm.es/services/anuncio/847135/pdf",
+  "municipio": "",
+  "fragmento": "…diciembre, por la que se nombran funcionarios y funcionarias de carrera a las personas aspirantes que han superado las pruebas selectivas para el acceso a la Escala de Gestión: Especialidad Auditoría y Contabilidad de la misma. Vista la propuesta elevada por el Tribunal Calificador de las pruebas selectivas convocadas por resolució…",
+  "detectado": "2026-12-24"
+ },
+ {
+  "promocion": true,
+  "tipo": "convocan",
+  "perfil": "Escala de Gestión",
+  "id": "BOE-A-2026-27097",
+  "fuente": "BOE · sección 2B (relleno)",
+  "titulo": "Resolución de 16 de diciembre de 2026, de la Universidad Politécnica de Cartagena, por la que se convocan pruebas selectivas para ingreso, por el sistema de promoción interna, en la Escala de Gestión.",
+  "organismo": "UNIVERSIDADES",
+  "seccion": "2B",
+  "fecha": "2026-12-24",
+  "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27097",
+  "municipio": "Universidad Politécnica de Cartagena",
+  "fragmento": "…o en el acuerdo del Consejo de Gobierno de 24 de marzo de 2026, se convocan pruebas selectivas, mediante el sistema de promoción interna, de cinco plazas de la Escala de Gestión de la Universidad Politécnica de Cartagena. En el ejercicio de las atribuciones conferidas por la Ley Orgánica 2/2023, de 22 de marzo, del Sistema Universitari…",
+  "detectado": "2026-12-24"
  }
 ]
