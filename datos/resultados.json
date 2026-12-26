@@ -973,5 +973,35 @@
   "municipio": "Universidad Politécnica de Cartagena",
   "fragmento": "…o en el acuerdo del Consejo de Gobierno de 24 de marzo de 2026, se convocan pruebas selectivas, mediante el sistema de promoción interna, de cinco plazas de la Escala de Gestión de la Universidad Politécnica de Cartagena. En el ejercicio de las atribuciones conferidas por la Ley Orgánica 2/2023, de 22 de marzo, del Sistema Universitari…",
   "detectado": "2026-12-24"
+ },
+ {
+  "promocion": false,
+  "tipo": "pruebas selectivas",
+  "perfil": "Gestión de la Investigación",
+  "id": "BORM-847162",
+  "fuente": "BORM",
+  "titulo": "6478 Resolución del Rector de la Universidad de Murcia R-1722/2026 de 18 de diciembre, por la que se nombran funcionarias de carrera a las personas aspirantes que han superado las pruebas selectivas para el acceso a la Escala de Diplomados Técnicos: Especialidad Gestión de la Investigación de la misma. (2 página/s - 693.43KB)",
+  "organismo": "Consejería de Medio Ambiente, Industria, Universidades, Investigación y Mar Menor - Universidad de Murcia",
+  "seccion": "I2. Autoridades y Personal",
+  "fecha": "2026-12-26",
+  "url": "https://www.borm.es/services/anuncio/847162/pdf",
+  "municipio": "",
+  "fragmento": "…an funcionarias de carrera a las personas aspirantes que han superado las pruebas selectivas para el acceso a la Escala de Diplomados Técnicos: Especialidad Gestión de la Investigación de la misma. Vista la propuesta elevada por el Tribunal Calificador de las pruebas selectivas convocadas por resolución del Rector de la Universidad de Murcia…",
+  "detectado": "2026-12-26"
+ },
+ {
+  "promocion": true,
+  "tipo": "convocatoria",
+  "perfil": "Administrativo",
+  "id": "BORM-847185",
+  "fuente": "BORM",
+  "titulo": "6501 Bases que rigen la convocatoria para la provisión de cuatro plazas de Técnico Educadora Infantil, y una plaza de Auxiliar Educación Infantil como personal laboral fijo del Ayuntamiento de Santomera por promoción interna. (11 página/s - 825.0KB)",
+  "organismo": "Santomera",
+  "seccion": "IV. Administración Local",
+  "fecha": "2026-12-26",
+  "url": "https://www.borm.es/services/anuncio/847185/pdf",
+  "municipio": "Santomera",
+  "fragmento": "…Registro General del Ayuntamiento de Santomera o mediante el procedimiento regulado en el artículo 16.4 de la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo/a Común de las Administraciones Públicas, en el plazo de 20 días hábiles contados a partir del siguiente al de la publicación del extracto de la convocatoria…",
+  "detectado": "2026-12-26"
  }
 ]
