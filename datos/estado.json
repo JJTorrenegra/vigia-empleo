@@ -1,6 +1,5 @@
 {
  "dias_boe": [
-  "2026-11-25",
   "2026-11-26",
   "2026-11-27",
   "2026-11-28",
@@ -29,13 +28,14 @@
   "2026-12-25",
   "2026-12-26",
   "2026-12-28",
-  "2026-12-29"
+  "2026-12-29",
+  "2026-12-30"
  ],
  "filtro": 3,
  "pendientes": {},
  "ultima": {
-  "hora": "30/12/2026 21:52",
-  "revisados": 0,
+  "hora": "31/12/2026 16:19",
+  "revisados": 116,
   "pendientes": 0
  },
  "portales_vistos": {
@@ -45,7 +45,14 @@
   "CTG:00011345MO": "2026-12-04",
   "CTG:00011308MO": "2026-12-04",
   "CTG:00011518MO": "2026-12-06",
-  "CTG:00011520MO": "2026-12-06"
+  "CTG:00011520MO": "2026-12-06",
+  "CTG:00011594MO": "2026-12-31",
+  "CTG:00011593MO": "2026-12-31",
+  "CTG:00011592MO": "2026-12-31",
+  "CTG:00011595MO": "2026-12-31",
+  "CTG:00011597MO": "2026-12-31",
+  "CTG:00011598MO": "2026-12-31",
+  "CTG:00011596MO": "2026-12-31"
  },
  "portales_actual": [
   {
@@ -90,10 +97,54 @@
        "detalle": "Concurso oposición (Libre) · Plazas: Libre 6",
        "fase": "Abierta",
        "plazo": "04/12/2026 - 12/01/2027",
-       "url": "https://selectact.cartagena.es/opac/ficha.php?informatico=00011517MO&codopac=OP003&idpag=2052311194&presenta=mercurio",
+       "url": "https://selectact.cartagena.es/opac/ficha.php?informatico=00011517MO&codopac=OP003&idpag=1519032588&presenta=mercurio",
        "busqueda": "Convocatorias con inscripción abierta",
        "portal": "Ayuntamiento de Cartagena · Convocatorias",
        "nuevo": false
+      },
+      {
+       "codigo": "00011594MO",
+       "titulo": "C1 AUXILIAR TÉCNICO DE JUVENTUD.",
+       "detalle": "Concurso oposición (Libre) · Plazas: Libre 3",
+       "fase": "Abierta",
+       "plazo": "31/12/2026 - 04/02/2027",
+       "url": "https://selectact.cartagena.es/opac/ficha.php?informatico=00011594MO&codopac=OP003&idpag=1519032588&presenta=mercurio",
+       "busqueda": "Convocatorias con inscripción abierta",
+       "portal": "Ayuntamiento de Cartagena · Convocatorias",
+       "nuevo": true
+      },
+      {
+       "codigo": "00011593MO",
+       "titulo": "C1 AUXILIAR TÉCNICO DE LABORATORIO.",
+       "detalle": "Concurso oposición (Libre) · Plazas: Libre 1",
+       "fase": "Abierta",
+       "plazo": "31/12/2026 - 04/02/2027",
+       "url": "https://selectact.cartagena.es/opac/ficha.php?informatico=00011593MO&codopac=OP003&idpag=1519032588&presenta=mercurio",
+       "busqueda": "Convocatorias con inscripción abierta",
+       "portal": "Ayuntamiento de Cartagena · Convocatorias",
+       "nuevo": true
+      },
+      {
+       "codigo": "00011592MO",
+       "titulo": "C1 AUXILIAR TÉCNICO DE TURISMO.",
+       "detalle": "Concurso oposición (Libre) · Plazas: Libre 4",
+       "fase": "Abierta",
+       "plazo": "31/12/2026 - 04/02/2027",
+       "url": "https://selectact.cartagena.es/opac/ficha.php?informatico=00011592MO&codopac=OP003&idpag=1519032588&presenta=mercurio",
+       "busqueda": "Convocatorias con inscripción abierta",
+       "portal": "Ayuntamiento de Cartagena · Convocatorias",
+       "nuevo": true
+      },
+      {
+       "codigo": "00011595MO",
+       "titulo": "A2 EDUCADOR SOCIAL.",
+       "detalle": "Concurso oposición (Libre) · Plazas: Libre 8",
+       "fase": "Abierta",
+       "plazo": "31/12/2026 - 04/02/2027",
+       "url": "https://selectact.cartagena.es/opac/ficha.php?informatico=00011595MO&codopac=OP003&idpag=1519032588&presenta=mercurio",
+       "busqueda": "Convocatorias con inscripción abierta",
+       "portal": "Ayuntamiento de Cartagena · Convocatorias",
+       "nuevo": true
       },
       {
        "codigo": "00011518MO",
@@ -101,7 +152,7 @@
        "detalle": "Concurso oposición (Libre) · Plazas: Libre 2",
        "fase": "Abierta",
        "plazo": "05/12/2026 - 13/01/2027",
-       "url": "https://selectact.cartagena.es/opac/ficha.php?informatico=00011518MO&codopac=OP003&idpag=2052311194&presenta=mercurio",
+       "url": "https://selectact.cartagena.es/opac/ficha.php?informatico=00011518MO&codopac=OP003&idpag=1519032588&presenta=mercurio",
        "busqueda": "Convocatorias con inscripción abierta",
        "portal": "Ayuntamiento de Cartagena · Convocatorias",
        "nuevo": false
@@ -112,7 +163,7 @@
        "detalle": "Concurso oposición (Libre) · Plazas: Libre 1",
        "fase": "Abierta",
        "plazo": "04/12/2026 - 12/01/2027",
-       "url": "https://selectact.cartagena.es/opac/ficha.php?informatico=00011519MO&codopac=OP003&idpag=2052311194&presenta=mercurio",
+       "url": "https://selectact.cartagena.es/opac/ficha.php?informatico=00011519MO&codopac=OP003&idpag=1519032588&presenta=mercurio",
        "busqueda": "Convocatorias con inscripción abierta",
        "portal": "Ayuntamiento de Cartagena · Convocatorias",
        "nuevo": false
@@ -123,7 +174,7 @@
        "detalle": "Concurso oposición (Libre) · Plazas: Libre 5",
        "fase": "Abierta",
        "plazo": "05/12/2026 - 13/01/2027",
-       "url": "https://selectact.cartagena.es/opac/ficha.php?informatico=00011520MO&codopac=OP003&idpag=2052311194&presenta=mercurio",
+       "url": "https://selectact.cartagena.es/opac/ficha.php?informatico=00011520MO&codopac=OP003&idpag=1519032588&presenta=mercurio",
        "busqueda": "Convocatorias con inscripción abierta",
        "portal": "Ayuntamiento de Cartagena · Convocatorias",
        "nuevo": false
@@ -134,7 +185,7 @@
        "detalle": "Concurso oposición (Promoción interna) · Plazas: Promoción interna 14",
        "fase": "Abierta",
        "plazo": "04/12/2026 - 12/01/2027",
-       "url": "https://selectact.cartagena.es/opac/ficha.php?informatico=00011307MO&codopac=OP003&idpag=2052311194&presenta=mercurio",
+       "url": "https://selectact.cartagena.es/opac/ficha.php?informatico=00011307MO&codopac=OP003&idpag=1519032588&presenta=mercurio",
        "busqueda": "Convocatorias con inscripción abierta",
        "portal": "Ayuntamiento de Cartagena · Convocatorias",
        "nuevo": false
@@ -145,7 +196,7 @@
        "detalle": "Concurso oposición (Promoción interna) · Plazas: Promoción interna 18",
        "fase": "Abierta",
        "plazo": "04/12/2026 - 12/01/2027",
-       "url": "https://selectact.cartagena.es/opac/ficha.php?informatico=00011345MO&codopac=OP003&idpag=2052311194&presenta=mercurio",
+       "url": "https://selectact.cartagena.es/opac/ficha.php?informatico=00011345MO&codopac=OP003&idpag=1519032588&presenta=mercurio",
        "busqueda": "Convocatorias con inscripción abierta",
        "portal": "Ayuntamiento de Cartagena · Convocatorias",
        "nuevo": false
@@ -156,10 +207,43 @@
        "detalle": "Concurso oposición (Promoción interna) · Plazas: Promoción interna 18",
        "fase": "Abierta",
        "plazo": "04/12/2026 - 12/01/2027",
-       "url": "https://selectact.cartagena.es/opac/ficha.php?informatico=00011308MO&codopac=OP003&idpag=2052311194&presenta=mercurio",
+       "url": "https://selectact.cartagena.es/opac/ficha.php?informatico=00011308MO&codopac=OP003&idpag=1519032588&presenta=mercurio",
        "busqueda": "Convocatorias con inscripción abierta",
        "portal": "Ayuntamiento de Cartagena · Convocatorias",
        "nuevo": false
+      },
+      {
+       "codigo": "00011597MO",
+       "titulo": "A2 TÉCNICO DE ORIENTACIÓN LABORAL.",
+       "detalle": "Concurso oposición (Libre) · Plazas: Libre 2",
+       "fase": "Abierta",
+       "plazo": "31/12/2026 - 04/02/2027",
+       "url": "https://selectact.cartagena.es/opac/ficha.php?informatico=00011597MO&codopac=OP003&idpag=1519032588&presenta=mercurio",
+       "busqueda": "Convocatorias con inscripción abierta",
+       "portal": "Ayuntamiento de Cartagena · Convocatorias",
+       "nuevo": true
+      },
+      {
+       "codigo": "00011598MO",
+       "titulo": "A1 TÉCNICO SUPERIOR DE LABORATORIO.",
+       "detalle": "Concurso oposición (Libre) · Plazas: Libre 1",
+       "fase": "Abierta",
+       "plazo": "31/12/2026 - 04/02/2027",
+       "url": "https://selectact.cartagena.es/opac/ficha.php?informatico=00011598MO&codopac=OP003&idpag=1519032588&presenta=mercurio",
+       "busqueda": "Convocatorias con inscripción abierta",
+       "portal": "Ayuntamiento de Cartagena · Convocatorias",
+       "nuevo": true
+      },
+      {
+       "codigo": "00011596MO",
+       "titulo": "A2 TRABAJADOR SOCIAL.",
+       "detalle": "Concurso oposición (Libre) · Plazas: Libre 26",
+       "fase": "Abierta",
+       "plazo": "31/12/2026 - 04/02/2027",
+       "url": "https://selectact.cartagena.es/opac/ficha.php?informatico=00011596MO&codopac=OP003&idpag=1519032588&presenta=mercurio",
+       "busqueda": "Convocatorias con inscripción abierta",
+       "portal": "Ayuntamiento de Cartagena · Convocatorias",
+       "nuevo": true
       }
      ],
      "error": ""
