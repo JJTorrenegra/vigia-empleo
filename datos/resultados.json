@@ -135,21 +135,6 @@
   "detectado": "2026-10-28"
  },
  {
-  "promocion": true,
-  "tipo": "convocatoria",
-  "perfil": "Administrativo",
-  "id": "BOE-A-2026-20561",
-  "fuente": "BOE · Oposiciones",
-  "titulo": "Resolución de 28 de septiembre de 2026, del Ayuntamiento de Torre-Pacheco (Murcia), referente a la convocatoria para proveer varias plazas.",
-  "organismo": "Administración Local",
-  "seccion": "",
-  "fecha": "2026-10-03",
-  "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-20561",
-  "municipio": "Torre-Pacheco",
-  "fragmento": "…Oficial de la Región de Murcia» número 224, de 28 de septiembre de 2026, se han publicado las bases que han de regir la convocatoria para proveer: Una plaza de Administrativo/a, perteneciente a la escala de Administración General, subescala Administrativa, por el sistema de concurso-oposición, en turno de promoción interna. Una plaz…",
-  "detectado": "2026-10-28"
- },
- {
   "promocion": false,
   "tipo": "convocatoria",
   "perfil": "Auxiliar Administrativo",
@@ -1168,5 +1153,35 @@
   "municipio": "Dolores",
   "fragmento": "…a, pertenecientes a la escala de Administración Especial, subescala Técnica, por el sistema de concurso-oposición, en turno de promoción interna. Dos plazas de Administrativo/a, pertenecientes a la escala de Administración General, subescala Administrativa, por el sistema de concurso-oposición, en turno de promoción interna. El plaz…",
   "detectado": "2026-12-31"
+ },
+ {
+  "promocion": true,
+  "tipo": "convocan",
+  "perfil": "Técnica de Gestión",
+  "id": "BORM-847381",
+  "fuente": "BORM",
+  "titulo": "1 Resolución del Rector de la Universidad de Murcia R-1775/2026 de 28 de diciembre, por la que se modifica la Resolución (R-1649/2025) de 12 de diciembre, por la que se convocan pruebas selectivas para la provisión de dos plazas de la Escala Técnica de Gestión de la misma. (28 página/s - 820.5KB)",
+  "organismo": "Consejería de Medio Ambiente, Industria, Universidades, Investigación y Mar Menor - Universidad de Murcia",
+  "seccion": "I2. Autoridades y Personal",
+  "fecha": "2027-01-02",
+  "url": "https://www.borm.es/services/anuncio/847381/pdf",
+  "municipio": "",
+  "fragmento": "…or la que se modifica la Resolución (R-1649/2025) de 12 de diciembre, por la que se convocan pruebas selectivas para la provisión de dos plazas de la Escala Técnica de Gestión de la misma. Con fecha 19 de diciembre de 2025 se publicó en el Boletín Oficial de la Región de Murcia n.º 292 la resolución del rector R-1649/2025, de 12 de…",
+  "detectado": "2027-01-02"
+ },
+ {
+  "promocion": false,
+  "tipo": "Plaza",
+  "perfil": "Administrativo",
+  "id": "BORM-847389",
+  "fuente": "BORM",
+  "titulo": "9 Anuncio sobre emplazamiento a los interesados en el procedimiento ordinario 5/2026 y 318/2026, seguidos ante el Tribunal de Instancia, Sección de lo Contencioso Administrativo, Plaza n.º 1 de Cartagena. (1 página/s - 661.96KB)",
+  "organismo": "San Javier",
+  "seccion": "IV. Administración Local",
+  "fecha": "2027-01-02",
+  "url": "https://www.borm.es/services/anuncio/847389/pdf",
+  "municipio": "San Javier",
+  "fragmento": "…ncio sobre emplazamiento a los interesados en el procedimiento ordinario 5/2026 y 318/2026, seguidos ante el Tribunal de Instancia, Sección de lo Contencioso Administrativo, Plaza n.º 1 de Cartagena. Ante el Tribunal de Instancia, Sección de lo Contencioso Administrativo, Plaza n.º 1 de Cartagena, se han interpuesto sendos recur…",
+  "detectado": "2027-01-02"
  }
 ]
